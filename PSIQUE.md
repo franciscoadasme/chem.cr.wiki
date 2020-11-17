@@ -26,14 +26,32 @@ chmod u+x psique
 
 ## From source
 
-You need to install the crystal compiler following [these steps](https://crystal-lang.org/install). Then, either download or clone the [chem.cr](https://github.com/franciscoadasme/chem.cr) repository into your local machine, and then:
+You need to install the crystal compiler by following [these steps](https://crystal-lang.org/install). Once it is installed, check the compiler by running:
 
 ```sh
-cd /path/to/dir
+$ crystal --version
+Crystal 0.35.1 [5999ae29b] (2020-06-19)
+
+LLVM: 8.0.0
+Default target: x86_64-unknown-linux-gnu
+```
+
+Then, do the following:
+
+```sh
+tag=$(curl -s https://api.github.com/repos/franciscoadasme/chem.cr/releases/latest | grep "tag_name" | cut -d\" -f4)
+wget https://github.com/franciscoadasme/chem.cr/archive/$tag.tar.gz -O chem.cr-${tag#v}.tar.gz
+tar xvf chem.cr-${tag#v}.tar.gz
+cd chem.cr-${tag#v}
 shards build --release --progress
 ```
 
-The `psique` executable would be created at `bin/psique`.
+The `psique` executable would be created at `bin/psique`. Check the compilation by:
+
+```sh
+$ ./bin/psique --version
+PSIQUE 1.1.1 (2020-11-16)
+```
 
 ## Windows
 
