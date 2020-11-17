@@ -1,4 +1,4 @@
-PSIQUE stands for Protein Secondary structure Identification on the basis of QUaternions and Electronic structure calculations and it is a geometry-based secondary structure assignment method that uses local helix parameters, quaternions, and a classification criterion derived from DFT calculations of polyalanine. The algorithm can identify common (alpha-, 3_10-, pi-helices and beta-strand) and rare (PP-II ribbon helix and gamma-helices) secondary structures, including handedness if appropriate.
+PSIQUE stands for Protein Secondary structure Identification on the basis of QUaternions and Electronic structure calculations and it is a geometry-based secondary structure assignment method that uses local helix parameters, quaternions, and a classification criterion derived from DFT calculations of polyalanine. The algorithm can identify common (alpha-, 3-10-, pi-helices and beta-strand) and rare (PP-II ribbon helix and gamma-helices) secondary structures, including handedness if appropriate.
 
 # Installation
 
@@ -6,7 +6,7 @@ PSIQUE can be downloaded from the GitHub repository for Unix-like OS or built fr
 
 ## Pre-built binaries
 
-Binaries for either MacOS or Linux are available. Go to the webpage of the latest release and manually download and decompress the corresponding version, or use the command line as follows.
+Binaries for either MacOS or Linux are available. Go to the webpage of the [latest release](https://github.com/franciscoadasme/chem.cr/releases/latest) and manually download and decompress the corresponding version, or use the command line as follows.
 
 ### Linux
 
