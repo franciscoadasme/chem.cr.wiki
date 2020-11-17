@@ -24,6 +24,10 @@ unzip psique.zip && \
 chmod u+x psique
 ```
 
+### Windows
+
+There is no version available for Windows as it is not supported by the Crystal language yet. It is recommended to use the Windows Subsystem for Linux (WSL) to run a local Linux distro within Windows and compile/run PSIQUE from it. For more information about WSL, refer to [WSL documentation](https://docs.microsoft.com/en-us/windows/wsl/about).
+
 ## From source
 
 You need to install the crystal compiler by following [these steps](https://crystal-lang.org/install). Once it is installed, check the compiler by running:
@@ -52,10 +56,6 @@ The `psique` executable would be created at `bin/psique`. Check the compilation 
 $ ./bin/psique --version
 PSIQUE 1.1.1 (2020-11-16)
 ```
-
-## Windows
-
-There is no version available for Windows as it is not supported by the Crystal language yet. It is recommended to use the Windows Subsystem for Linux (WSL) to run a local Linux distro within Windows and compile/run PSIQUE from it. For more information about WSL, refer to [WSL documentation](https://docs.microsoft.com/en-us/windows/wsl/about).
 
 # Usage
 
@@ -111,7 +111,9 @@ VMD uses the `STRIDE_BIN` environment variable to detect the STRIDE binary, so d
 STRIDE_BIN=/path/to/psique-stride vmd
 ```
 
-**Important** A STRIDE citation notice is printed out by VMD when computing secondary structure, but it is not telling of the program that it was run.
+Note that a STRIDE citation notice is printed out by VMD when computing secondary structure, but it is not telling of the program that it was run.
+
+**Important** This doesn't work on the Windows Subsystem for Linux (WSL) as the `STRIDE_BIN` environment variable is ignored by VMD on Windows for some reason.
 
 ### Other
 
